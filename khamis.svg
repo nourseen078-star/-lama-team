@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 600 360">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#14253f"/>
+        <stop offset="100%" stop-color="#7345a7"/>
+      </linearGradient>
+    </defs>
+    <rect width="600" height="360" fill="url(#g)"/>
+    <circle cx="520" cy="40" r="90" fill="rgba(255,255,255,.06)"/>
+    <circle cx="75" cy="55" r="70" fill="rgba(255,255,255,.05)"/>
+    
+        <rect x="100" y="130" width="70" height="170" rx="8" fill="rgba(255,255,255,.2)"/>
+        <rect x="180" y="85" width="90" height="215" rx="8" fill="rgba(255,255,255,.28)"/>
+        <rect x="280" y="115" width="65" height="185" rx="8" fill="rgba(255,255,255,.2)"/>
+        <rect x="355" y="150" width="75" height="150" rx="8" fill="rgba(255,255,255,.24)"/>
+        <rect x="440" y="100" width="50" height="200" rx="8" fill="rgba(255,255,255,.16)"/>
+        <path d="M0 320 C110 300 160 340 260 315 S420 290 600 320 L600 360 L0 360 Z" fill="rgba(59,208,163,.22)"/>
+        
+    <rect x="34" y="34" width="265" height="116" rx="26" fill="rgba(8,19,31,.35)" stroke="rgba(255,255,255,.16)"/>
+    <text x="58" y="88" font-size="34" font-family="Tajawal, Arial" fill="#ffffff" font-weight="800">خميس مشيط</text>
+    <text x="58" y="122" font-size="18" font-family="Tajawal, Arial" fill="#d6e7f8">مدينة وحياة وخيارات متنوعة</text>
+    <rect x="58" y="238" width="110" height="38" rx="19" fill="#58a6ff" opacity=".95"/>
+    <text x="80" y="263" font-size="18" font-family="Tajawal, Arial" fill="#071019" font-weight="700">اكتشف الآن</text>
+    </svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 600 360">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#093253"/>
+        <stop offset="100%" stop-color="#1a7bd6"/>
+      </linearGradient>
+    </defs>
+    <rect width="600" height="360" fill="url(#g)"/>
+    <circle cx="520" cy="40" r="90" fill="rgba(255,255,255,.06)"/>
+    <circle cx="75" cy="55" r="70" fill="rgba(255,255,255,.05)"/>
+    
+        <circle cx="490" cy="85" r="38" fill="#ffd166" opacity=".95"/>
+        <path d="M0 210 C80 190 140 230 220 210 S360 180 450 205 S540 225 600 205 L600 360 L0 360 Z" fill="rgba(255,255,255,.18)"/>
+        <path d="M0 245 C90 225 160 265 250 245 S390 210 480 245 S560 260 600 245" stroke="#7fd6ff" stroke-width="12" fill="none" opacity=".8"/>
+        <path d="M0 285 C90 265 160 305 250 285 S390 250 480 285 S560 300 600 285" stroke="#53b7f7" stroke-width="12" fill="none" opacity=".75"/>
+        <path d="M80 230 L150 185 L190 230 Z" fill="rgba(255,255,255,.28)"/>
+        <rect x="132" y="190" width="8" height="42" fill="#fff" opacity=".9"/>
+        
+    <rect x="34" y="34" width="265" height="116" rx="26" fill="rgba(8,19,31,.35)" stroke="rgba(255,255,255,.16)"/>
+    <text x="58" y="88" font-size="34" font-family="Tajawal, Arial" fill="#ffffff" font-weight="800">البرك</text>
+    <text x="58" y="122" font-size="18" font-family="Tajawal, Arial" fill="#d6e7f8">كورنيش وجلسات بحرية</text>
+    <rect x="58" y="238" width="110" height="38" rx="19" fill="#3bd0a3" opacity=".95"/>
+    <text x="80" y="263" font-size="18" font-family="Tajawal, Arial" fill="#071019" font-weight="700">اكتشف الآن</text>
+    </svg>

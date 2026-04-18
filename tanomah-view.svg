@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2a43"/><stop offset="100%" stop-color="#07131f"/></linearGradient>
+        <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3bd0a3"/><stop offset="100%" stop-color="#58a6ff"/></linearGradient>
+      </defs>
+      <rect width="900" height="520" rx="36" fill="url(#g)"/>
+      <circle cx="120" cy="90" r="170" fill="rgba(255,255,255,.05)"/>
+      <circle cx="820" cy="420" r="210" fill="rgba(255,255,255,.04)"/>
+      
+        <path d="M0 370 L140 220 L240 330 L330 180 L470 360 L640 150 L900 420 L900 520 L0 520 Z" fill="rgba(255,255,255,.12)"/>
+        <path d="M0 410 L180 260 L260 360 L390 210 L520 380 L670 220 L900 440 L900 520 L0 520 Z" fill="rgba(59,208,163,.35)"/>
+        <circle cx="720" cy="120" r="55" fill="rgba(255,209,102,.9)"/>
+        <ellipse cx="150" cy="160" rx="80" ry="24" fill="rgba(255,255,255,.12)"/>
+        <ellipse cx="250" cy="125" rx="55" ry="18" fill="rgba(255,255,255,.10)"/>
+        
+      <g transform="translate(58, 30)">
+        <rect x="0" y="0" width="280" height="120" rx="28" fill="rgba(5,11,19,.52)" stroke="rgba(255,255,255,.12)"/>
+        <text x="28" y="52" font-size="42" font-weight="800" fill="#ffffff" font-family="Tajawal, Arial">تنومة</text>
+        <text x="28" y="88" font-size="24" font-weight="600" fill="#dbe9ff" font-family="Tajawal, Arial">طبيعة وجبال</text>
+      </g>
+    </svg>
